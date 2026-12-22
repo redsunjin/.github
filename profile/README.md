@@ -25,6 +25,12 @@ I work in public-sector IT and build tools with AI for everyday life and work.
 - **[dev_showcase](https://redsunjin.github.io/dev_showcase/)** — Developer fundamentals learning app with visual guides and quizzes. [GitHub](https://github.com/redsunjin/dev_showcase)
 - **[UI/UX Vibe Studio](https://redsunjin.github.io/uiux-vibe-studio/)** — Interactive UI/UX pattern library and studio for designing and reviewing responsive interfaces
 
+- **[Tactile Solar Studio](https://tactile-solar-studio.web.app/)** — A digital fidget studio with tactile controls and sound (PWA).
+- **[개념 플레이랩](https://redsunjin.github.io/concept-playlab/series.html)** — A Korean-language learning lab for exploring concepts through interactive experiments.
+
+### Interactive fiction
+- **[붕괴 (Collapse)](https://tangle-studio.github.io/Collapse/)** — A browser-based sci-fi story shaped by the reader’s choices.
+
 ### Demos and tools
 - **[ConsentGuard AI](https://redsunjin.github.io/consentguard-ai-public/)** — A web demo for reviewing terms and consent before you agree.
 - **[시민의 AI · Civic AI Hub](https://github.com/redsunjin/civic-ai-hub)** — An independent reference project for connecting AI tools to traceable public information.
