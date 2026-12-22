@@ -13,11 +13,17 @@ I work in public-sector IT and build tools with AI for everyday life and work.
 ## Selected projects
 
 ### Released apps
+
+#### iOS apps
 - **[김콩](https://buddy-agent-k.github.io/)** — A personal AI companion that remembers conversations. [App Store](https://apps.apple.com/kr/app/id6804726430)
 - **[TRIP119](https://e3o-labs.github.io/trip119/)** — A travel planner that helps you adjust when plans change. [App Store](https://apps.apple.com/kr/app/id6797895828)
 - **[나란히 걸어봄](https://e3o-labs.github.io/pet-readiness/)** — Seven-day life practice before adopting a dog · [App Store](https://apps.apple.com/kr/app/나란히-걸어봄/id6808245716)
 - **[Lucky (럭키)](https://e3o-labs.github.io/lucky/)** — A personal journal for reflecting on the paths your choices create · [App Store](https://apps.apple.com/kr/app/lucky/id6808886591)
 - **[Umbra](https://e3o-labs.github.io/umbra/)** — A personal archive for words, photos, light, and shadows · [App Store](https://apps.apple.com/kr/app/id6826828418)
+
+#### Web apps
+- **[dev_showcase](https://redsunjin.github.io/dev_showcase/)** — Developer fundamentals learning app with visual guides and quizzes. [GitHub](https://github.com/redsunjin/dev_showcase)
+- **[UI/UX Vibe Studio](https://redsunjin.github.io/uiux-vibe-studio/)** — Interactive UI/UX pattern library and studio for designing and reviewing responsive interfaces
 
 ### Demos and tools
 - **[ConsentGuard AI](https://redsunjin.github.io/consentguard-ai-public/)** — A web demo for reviewing terms and consent before you agree.
@@ -28,8 +34,6 @@ I work in public-sector IT and build tools with AI for everyday life and work.
 
 - **[ane-context-ai](https://github.com/Lightning-Public/ane-context-ai)** — Provenance-first context packages for Ancient Near Eastern texts, artifacts, and debates
 - **[AquaGuard-AI](https://github.com/Lightning-Public/AquaGuard-AI)** — Open-source computer vision framework for water safety and child drowning prevention
-- **[dev_showcase](https://github.com/redsunjin/dev_showcase)** — Developer fundamentals learning app with visual guides and quizzes
-- **[UI/UX Vibe Studio](https://redsunjin.github.io/uiux-vibe-studio/)** — Interactive UI/UX pattern library and studio for designing and reviewing responsive interfaces
 
 > **[ 🔍 View More Public Repositories ](https://github.com/redsunjin?tab=repositories)**
 
