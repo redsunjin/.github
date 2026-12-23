@@ -29,7 +29,7 @@ I work in public-sector IT and build tools with AI for everyday life and work.
 - **[개념 플레이랩](https://redsunjin.github.io/concept-playlab/series.html)** — A Korean-language learning lab for exploring concepts through interactive experiments.
 
 ### Web games
-- **[핑거라이드 클럽 (Finger Ride Club)](https://tangle-studio.github.io/finger-ride/play/#skate)** — A two-finger board sports game. Jump straight into the skateboard course. [![Tangle Studio](https://raw.githubusercontent.com/redsunjin/.github/main/profile/tangle-studio-badge.svg)](https://tangle-studio.github.io/)
+- **[핑거라이드 클럽 (Finger Ride Club)](https://tangle-studio.github.io/finger-ride/)** — A two-finger board sports game featuring skateboarding, surfing, snowboarding, and skimboarding. [![Tangle Studio](https://raw.githubusercontent.com/redsunjin/.github/main/profile/tangle-studio-badge.svg)](https://tangle-studio.github.io/)
 
 ### Interactive fiction
 - **[붕괴 (Collapse)](https://tangle-studio.github.io/Collapse/)** — A browser-based sci-fi story shaped by the reader’s choices. [![Tangle Studio](https://raw.githubusercontent.com/redsunjin/.github/main/profile/tangle-studio-badge.svg)](https://tangle-studio.github.io/)
