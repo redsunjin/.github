@@ -8,6 +8,9 @@ I work in public-sector IT and build tools with AI for everyday life and work.
   <a href="https://redsunjin.github.io/.github/index.html">
     <img src="https://raw.githubusercontent.com/redsunjin/.github/main/profile/banner.svg" alt="Enter The Builder's Tale" width="400">
   </a>
+  <a href="https://redsunjin.github.io/.github/tree-3d.html">
+    <img src="https://raw.githubusercontent.com/redsunjin/.github/main/profile/gru-banner.svg" alt="그루 보기" width="400">
+  </a>
 </p>
 
 ## Selected projects
