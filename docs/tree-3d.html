@@ -877,11 +877,10 @@ function applyVisualFilters() {
     m.opacity = isFiltering ? 0.08 : 0.62;
   });
 
-  // Highlight selected branch bark with warm gold glow
+  // Keep branch bark natural (highlight via gold leaf outlines only)
   branchRecords.forEach(rec => {
-    const selected = Boolean(activeOwner && rec.owner === activeOwner);
-    rec.mesh.material.emissive.set(selected ? '#ffd43b' : '#000000');
-    rec.mesh.material.emissiveIntensity = selected ? 0.38 : 0;
+    rec.mesh.material.emissive.set('#000000');
+    rec.mesh.material.emissiveIntensity = 0;
   });
 
   leafEntries.forEach(entry => {
@@ -917,8 +916,8 @@ function applyVisualFilters() {
     } else if (activeOwner) {
       if (isSelectedBranch) {
         entry.mesh.material.color.copy(entry.baseColor);
-        entry.mesh.material.emissive.set('#ffe066');
-        entry.mesh.material.emissiveIntensity = 0.14;
+        entry.mesh.material.emissive.set('#000000');
+        entry.mesh.material.emissiveIntensity = 0;
         entry.mesh.material.transparent = false;
         entry.mesh.material.opacity = 1;
         entry.mesh.scale.setScalar(entry.baseScale * 1.18);
