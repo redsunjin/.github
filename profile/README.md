@@ -44,6 +44,7 @@ I work in public-sector IT and build tools with AI for everyday life and work.
 
 ## More public projects
 
+- **[Portfolio Gallery](https://github.com/redsunjin/portfolio-gallery)** — An open-source gallery that turns GitHub repositories into interactive visualizations, starting with the Gru 3D Tree.
 - **[ane-context-ai](https://github.com/Lightning-Public/ane-context-ai)** — Provenance-first context packages for Ancient Near Eastern texts, artifacts, and debates
 - **[AquaGuard-AI](https://github.com/Lightning-Public/AquaGuard-AI)** — Open-source computer vision framework for water safety and child drowning prevention
 
