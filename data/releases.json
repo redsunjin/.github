@@ -1,0 +1,24 @@
+{
+  "redsunjin": [
+    ["dev_showcase", "https://redsunjin.github.io/dev_showcase/"],
+    ["UI/UX Vibe Studio", "https://redsunjin.github.io/uiux-vibe-studio/"],
+    ["개념 플레이랩", "https://redsunjin.github.io/concept-playlab/series.html"]
+  ],
+  "e3o-labs": [
+    ["TRIP119", "https://apps.apple.com/kr/app/id6797895828"],
+    ["나란히 걸어봄", "https://apps.apple.com/kr/app/id6808245716"],
+    ["Lucky", "https://apps.apple.com/kr/app/id6808886591"],
+    ["Umbra", "https://apps.apple.com/kr/app/id6826828418"]
+  ],
+  "buddy-agent-k": [
+    ["김콩", "https://apps.apple.com/kr/app/id6804726430"]
+  ],
+  "tangle-studio": [
+    ["핑거라이드 클럽", "https://tangle-studio.github.io/finger-ride/"],
+    ["붕괴", "https://tangle-studio.github.io/Collapse/"],
+    ["Tactile Solar Studio", "https://tactile-solar-studio.web.app/"]
+  ],
+  "famops": [
+    ["3SEC", "https://famops.github.io/3sec/"]
+  ]
+}

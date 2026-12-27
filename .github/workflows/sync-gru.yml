@@ -1,0 +1,40 @@
+name: Sync Gru Snapshot
+
+on:
+  schedule:
+    - cron: '0 0 * * 1' # Every Monday 09:00 KST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Sync GitHub repositories into Gru
+        if: ${{ secrets.GRU_SYNC_TOKEN != '' }}
+        env:
+          GRU_SYNC_TOKEN: ${{ secrets.GRU_SYNC_TOKEN }}
+        run: node scripts/sync-gru.mjs
+
+      - name: Commit and push if updated
+        if: ${{ secrets.GRU_SYNC_TOKEN != '' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/tree-3d.html profile/gru-banner.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(gru): sync GitHub snapshot and banner counts"
+            git push
+          else
+            echo "No changes to commit."
+          fi
