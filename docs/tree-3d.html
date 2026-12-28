@@ -45,11 +45,46 @@
     background: var(--bg-ui); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
     border: 1px solid var(--edge); border-radius: 16px;
     padding: 14px 16px; box-shadow: var(--shadow);
-    transition: background .3s, color .3s;
+    transition: background .3s, color .3s, padding .2s, border-radius .2s;
   }
-  .hud-header small {
+  .hud-header-top {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .hud-header small.hud-eyebrow {
     display: block; font-size: 11px; letter-spacing: .12em; font-weight: 700;
     color: var(--accent); margin-bottom: 2px;
+  }
+  .hud-compact-pill {
+    display: none; align-items: center; gap: 6px;
+    font-size: 13.5px; font-weight: 700; white-space: nowrap;
+  }
+  .hud-search-badge {
+    font-size: 11px; font-weight: 600; color: var(--fruit);
+  }
+  .hud-search-badge[hidden] { display: none; }
+  .hud-toggle {
+    flex-shrink: 0; width: 28px; height: 28px; padding: 0;
+    display: inline-flex; align-items: center; justify-content: center;
+    border-radius: 8px; border: 1px solid var(--edge);
+    background: transparent; color: var(--muted);
+    font: inherit; font-size: 13px; line-height: 1; cursor: pointer;
+    transition: background .15s, color .15s, border-color .15s;
+  }
+  .hud-toggle:hover {
+    background: rgba(120, 150, 125, 0.16); color: var(--ink); border-color: var(--accent);
+  }
+  .hud-header.is-collapsed {
+    padding: 6px 8px 6px 13px; border-radius: 999px; cursor: pointer;
+  }
+  .hud-header.is-collapsed .hud-eyebrow,
+  .hud-header.is-collapsed .hud-body {
+    display: none;
+  }
+  .hud-header.is-collapsed .hud-compact-pill {
+    display: inline-flex;
+  }
+  .hud-header.is-collapsed .hud-toggle {
+    border-radius: 999px;
   }
   .hud-header h1 {
     margin: 0; font-size: 1.45rem; letter-spacing: -.03em; line-height: 1.15;
@@ -214,13 +249,19 @@
 <div id="canvas-wrap" aria-label="배움과 작업의 나무 3D"></div>
 <div id="labels-layer"></div>
 
-<header class="hud-header">
-  <small>REDSUNJIN · TREE OF MAKING</small>
-  <h1>그루</h1>
-  <p class="subtitle">배움과 작업의 나무</p>
-  <p class="summary" id="summary"></p>
-  <div class="search-row">
-    <input id="search" type="search" placeholder="조직 또는 저장소 검색..." aria-label="저장소 검색">
+<header class="hud-header" id="hud-header">
+  <div class="hud-header-top">
+    <small class="hud-eyebrow">REDSUNJIN · TREE OF MAKING</small>
+    <span class="hud-compact-pill" aria-hidden="true">🌳 그루<span class="hud-search-badge" id="hud-search-badge" hidden>· 검색 중</span></span>
+    <button class="hud-toggle" id="btn-hud-toggle" type="button" aria-expanded="true" aria-controls="hud-body" aria-label="정보 패널 접기" title="접기 / 펼치기">▴</button>
+  </div>
+  <div class="hud-body" id="hud-body">
+    <h1>그루</h1>
+    <p class="subtitle">배움과 작업의 나무</p>
+    <p class="summary" id="summary"></p>
+    <div class="search-row">
+      <input id="search" type="search" placeholder="조직 또는 저장소 검색..." aria-label="저장소 검색">
+    </div>
   </div>
 </header>
 
@@ -1034,8 +1075,26 @@ btnTheme.addEventListener('click', () => {
   applyVisualFilters();
 });
 
+const hudHeader = document.getElementById('hud-header');
+const btnHudToggle = document.getElementById('btn-hud-toggle');
+const hudSearchBadge = document.getElementById('hud-search-badge');
+function setHudCollapsed(collapsed) {
+  hudHeader.classList.toggle('is-collapsed', collapsed);
+  btnHudToggle.setAttribute('aria-expanded', String(!collapsed));
+  btnHudToggle.setAttribute('aria-label', collapsed ? '정보 패널 펼치기' : '정보 패널 접기');
+  btnHudToggle.textContent = collapsed ? '▾' : '▴';
+}
+btnHudToggle.addEventListener('click', e => {
+  e.stopPropagation();
+  setHudCollapsed(!hudHeader.classList.contains('is-collapsed'));
+});
+hudHeader.addEventListener('click', () => {
+  if (hudHeader.classList.contains('is-collapsed')) setHudCollapsed(false);
+});
+
 document.getElementById('search').addEventListener('input', e => {
   searchTerm = e.target.value;
+  hudSearchBadge.hidden = !searchTerm.trim();
   applyVisualFilters();
 });
 
